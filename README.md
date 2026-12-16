@@ -1,18 +1,31 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/thydynh03/swipelate-src/main/website/assets/icon-256.png" width="88" alt="Swipelate logo">
+
 # Swipelate
 
-Bôi đen văn bản ở bất kỳ ứng dụng nào, bản dịch hiện ngay tại chỗ. Windows 10/11 và macOS (chip Apple).
+**Select text in any app. The translation appears right where you are.**
 
-**Trang chủ, hướng dẫn và tải về: https://swipelate.com/**
+[![Release](https://img.shields.io/github/v/release/thydynh03/swipelate?color=ff7a59)](https://github.com/thydynh03/swipelate/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/thydynh03/swipelate/total?color=2ea44f)](https://github.com/thydynh03/swipelate/releases)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20it-0078d4?logo=microsoft)](https://apps.microsoft.com/detail/9NWX2CTRQ2RX)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/thydynh03/swipelate-src/blob/main/LICENSE)
 
-| Hệ điều hành | Tải bản mới nhất |
+[Website](https://swipelate.com/) · [Documentation](https://swipelate.com/docs.html) · [Source code](https://github.com/thydynh03/swipelate-src)
+
+</div>
+
+## Download
+
+| Platform | Download |
 |---|---|
-| Windows 10/11 x64 | [Swipelate-Setup-x64.exe](https://github.com/thydynh03/swipelate/releases/latest/download/Swipelate-Setup-x64.exe) |
-| macOS 11+ (chip Apple) | [Swipelate-macOS-AppleSilicon.dmg](https://github.com/thydynh03/swipelate/releases/latest/download/Swipelate-macOS-AppleSilicon.dmg) |
+| Windows 10/11 x64 | [Microsoft Store](https://apps.microsoft.com/detail/9NWX2CTRQ2RX) (recommended) · [Swipelate-Setup-x64.exe](https://github.com/thydynh03/swipelate/releases/latest/download/Swipelate-Setup-x64.exe) |
+| macOS 11+ (Apple Silicon) | [Swipelate-macOS-AppleSilicon.dmg](https://github.com/thydynh03/swipelate/releases/latest/download/Swipelate-macOS-AppleSilicon.dmg) |
 
-Mỗi bản phát hành có tệp `SHA256SUMS.txt` để kiểm tra bộ cài. Các bản trước nằm ở mục [Releases](https://github.com/thydynh03/swipelate/releases).
+Every release includes `SHA256SUMS.txt` for verifying installers. Older versions are under [Releases](https://github.com/thydynh03/swipelate/releases).
 
-Repo này chỉ dùng để phát hành bộ cài, không chứa mã nguồn. Câu hỏi và báo lỗi: https://swipelate.com/contact.html
+This repository publishes the installers. The source code, issues and pull requests live in **[thydynh03/swipelate-src](https://github.com/thydynh03/swipelate-src)** (MIT License).
 
 ---
 
-Select text in any app and the translation appears right there. Downloads, documentation and contact: https://swipelate.com/. This repository only hosts the installers; it holds no source code. License: https://swipelate.com/license.html
+**Tiếng Việt:** Bôi đen văn bản ở bất kỳ ứng dụng nào, bản dịch hiện ngay tại chỗ. Tải bản mới nhất ở bảng trên; mã nguồn mở (MIT) tại [swipelate-src](https://github.com/thydynh03/swipelate-src). Hướng dẫn và liên hệ: https://swipelate.com/
